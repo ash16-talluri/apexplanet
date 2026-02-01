@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TripTact - Explore More</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+        /* Background: World Map */
+        body {
+            background: url('https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/World_map_blank_without_borders.svg/1920px-World_map_blank_without_borders.svg.png') no-repeat center center/cover;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            text-align: center;
+            color: white;
+            position: relative;
+        }
+        /* Dark Overlay for Readability */
+        body::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.5);
+            z-index: 0;
+        }
+        /* Logo Container */
+        .logo {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 100%;
+            margin-bottom: 20px;
+        }
+        .logo img {
+            width: 500px;
+            height: auto;
+        }
+        /* Tagline */
+        #tagline {
+            font-size: 24px;
+            font-weight: 300;
+            position: relative;
+            z-index: 1;
+        }
+        /* CTA Button */
+        #cta-btn {
+            margin-top: 20px;
+            padding: 15px 30px;
+            font-size: 18px;
+            font-weight: bold;
+            background: #f3f4f3;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: 0.3s;
+            position: relative;
+            z-index: 1;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        #cta-btn:hover {
+            background: #d3d7d200;
+        }
+        .search-icon {
+            width: 20px;
+            height: 20px;
+        }
+        /* Search Bar */
+        #search-box {
+            display: none;
+            margin-top: 20px;
+            position: relative;
+            z-index: 1;
+        }
+        #search-input {
+            padding: 10px;
+            font-size: 16px;
+            width: 250px;
+            border: 2px solid rgb(99, 130, 27);
+            border-radius: 5px;
+            background: rgba(255, 255, 255, 0.9);
+            text-align: center;
+            outline: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="logo">
+        <img src="C:\Users\ashrita\Pictures\Screenshots\Screenshot 2025-02-06 233709.png" alt="TripTact Logo">
+    </div>
+    
+    
+    
+    <button id="cta-btn" onclick="showSearch()">
+        Start Planning Now
+        <img src="https://cdn-icons-png.flaticon.com/512/622/622669.png" alt="Search Icon" class="search-icon">
+    </button>
+
+    <div id="search-box">
+        <input type="text" id="search-input" placeholder="Where do you want to go?">
+    </div>
+
+    <script>
+        function showSearch() {
+            document.getElementById("search-box").style.display = "block";
+        }
+    </script>
+</body>
+</html>
